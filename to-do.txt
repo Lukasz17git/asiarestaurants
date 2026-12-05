@@ -27,12 +27,12 @@ Primero lo tuyo, luego lo del cliente: varias cosas dependen de lo que conteste.
    05/12/2026.
    [x] Mirar qué URLs salen en Indexación > Páginas > "Duplicada: el usuario no
        ha indicado ninguna versión canónica"
+   [x] Pedir la indexación de /, /pedidos y /restaurant en Search Console >
+       Inspección de URLs
    [ ] Pulsar "Validar corrección" en "Duplicada: el usuario no ha indicado
        ninguna versión canónica"
    [ ] Enviar https://asiarestaurants.es/sitemap.xml en Search Console >
        Sitemaps después del deploy
-   [ ] Pedir la indexación de https://asiarestaurants.es/ en Search Console >
-       Inspección de URLs, después del deploy
    [ ] Importar la web en Bing Webmaster Tools desde Search Console, si aún no
        está
 
