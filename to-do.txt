@@ -21,18 +21,18 @@ Primero lo tuyo, luego lo del cliente: varias cosas dependen de lo que conteste.
 2. SEARCH CONSOLE Y BING                                                      TÚ
 ────────────────────────────────────────────────────────────────────────────────
    /legal es nueva (también /ca/legal y /en/legal), y la home dice a Google el
-   nombre del sitio ("Asia Restaurants") y su foto (search-photo-*.jpg). Search
-   Console avisó el 03/12/2026 de páginas "Duplicada: el usuario no ha indicado
-   ninguna versión canónica"; desde el 05/12/2026 la carta de vinos repetida,
-   las cartas viejas y /qr-new dan 404.
+   nombre del sitio ("Asia Restaurants") y su foto (search-photo-*.jpg). La URL
+   "Duplicada: el usuario no ha indicado ninguna versión canónica" del aviso del
+   03/12/2026 es /pdfs/CartaLlevar2024_compressed.pdf, que da 404 desde el
+   05/12/2026.
+   [x] Mirar qué URLs salen en Indexación > Páginas > "Duplicada: el usuario no
+       ha indicado ninguna versión canónica"
+   [ ] Pulsar "Validar corrección" en "Duplicada: el usuario no ha indicado
+       ninguna versión canónica"
    [ ] Enviar https://asiarestaurants.es/sitemap.xml en Search Console >
        Sitemaps después del deploy
    [ ] Pedir la indexación de https://asiarestaurants.es/ en Search Console >
        Inspección de URLs, después del deploy
-   [ ] Abrir Indexación > Páginas > "Duplicada: el usuario no ha indicado
-       ninguna versión canónica" y mirar qué URLs salen
-   [ ] Si son PDF de /pdfs/, /menu-pdfs-old/ o /qr-new: pulsar "Validar
-       corrección"; si es otra URL, pasármela
    [ ] Importar la web en Bing Webmaster Tools desde Search Console, si aún no
        está
 
@@ -40,9 +40,8 @@ Primero lo tuyo, luego lo del cliente: varias cosas dependen de lo que conteste.
 ────────────────────────────────────────────────────────────────────────────────
    Desde el 05/12/2026 dan 404: /pdfs/..., /menu-pdfs-old/..., /qr-new y
    /menu-pdfs/CartaJulio2023.pdf. Los QR impresos abren /qr y siguen bien.
-   [ ] Revisar que el enlace de menú de la ficha de Google, Instagram y Glovo no
-       apunte a ninguna de ellas
-   [ ] Si alguno sí: cambiarlo a https://asiarestaurants.es/menu
+   [x] Revisar la ficha de Google, Instagram, Glovo y Facebook: ninguna enlaza a
+       esas rutas (Google e Instagram, a https://asiarestaurants.es/)
 
 4. MANDAR LAS FOTOS PARA GLOVO                                           CLIENTE
 ────────────────────────────────────────────────────────────────────────────────
