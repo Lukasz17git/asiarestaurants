@@ -11,7 +11,6 @@ import NotFound from './notFound/NotFound';
 import ScrollToTop from './ScrollToTop';
 import PageHead from './seo/PageHead';
 import Qr from './qr/Qr';
-import QrNew from './qrNew/QrNew'
 import { basename } from './language';
 
 const Pedidos = lazy(() => import('./pedidos/Pedidos'))
@@ -37,7 +36,6 @@ function App() {
           </Route>
           {/* The QR codes on the tables open these, without the navbar */}
           <Route path='/qr' element={<Qr />} />
-          <Route path='/qr-new' element={<QrNew />} />
         </Routes>
       </div>
     </BrowserRouter>

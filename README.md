@@ -15,7 +15,7 @@ Reggio Emilia, Ravenna and Correggio), in Spanish (`/`), Catalan (`/ca`) and Eng
 | PDF menu | [Menu maker](https://carta-menu-restaurante.vercel.app/) ([code](https://github.com/Lukasz17git/restaurant_menu_maker)) | Builds the printed menu from this site's `public/dishes/` |
 | Visits | [GoatCounter](https://asiarestaurants.goatcounter.com) | Visits per page, plus WhatsApp orders and bookings, calls, Instagram and Facebook clicks and dishes shared (`share-…`) under «Events»; no cookies |
 | Instagram, Facebook | <https://www.instagram.com/asiavilafranca/>, [Facebook](https://www.facebook.com/profile.php?id=100082102034055) | Linked from the footer |
-| Table QR codes | `/qr` and `/qr-new` | Open the PDF menus; no navbar, out of search results |
+| Table QR codes | `/qr` | Every printed QR code (tables, menu box, street poster) opens `https://www.asiarestaurants.es/qr`, which links the PDF menus; no navbar, out of search results |
 | Photos for Glovo | `/fotos-mejoradas-glovo` ([page](public/fotos-mejoradas-glovo.html)) | The client downloads the dishes' photos, original or compressed, named by number and name; only reached by its link, out of search results |
 | Dish photos, fonts and images not in use | [not-used-assets/](not-used-assets/README.md) | Kept to reuse later; not built or published |
 
@@ -28,7 +28,7 @@ Reggio Emilia, Ravenna and Correggio), in Spanish (`/`), Catalan (`/ca`) and Eng
 | Allergens of a dish | `allergens` in [public/dishes/dishes.json](public/dishes/dishes.json): see [Dishes](#dishes) |
 | Dishes, prices and photos of the menu page and online orders (and the PDF menu) | [public/dishes/](public/dishes/): see [Dishes](#dishes) |
 | The menu cards (lunch, dinner, takeaway) and their PDFs | [src/Menu/MenusData.js](src/Menu/MenusData.js); the PDFs are in [public/menu-pdfs/](public/menu-pdfs/) |
-| PDFs opened by the table QR codes | [src/qr/qrData.js](src/qr/qrData.js) and [src/qrNew/qrData.js](src/qrNew/qrData.js) |
+| PDFs opened by the table QR codes | [src/qr/qrData.js](src/qr/qrData.js) |
 | The home's most popular dishes and cuisine cards | [src/Home/examplesData.js](src/Home/examplesData.js) and [src/Home/cocinaData.js](src/Home/cocinaData.js) |
 | The restaurants of `/restaurant` | [src/Restaurant/restaurantsData.js](src/Restaurant/restaurantsData.js) |
 | Delivery postal codes, fees and minimum order | [src/pedidos/deliveryRules.js](src/pedidos/deliveryRules.js) |
@@ -50,9 +50,6 @@ hours ("Todos los días · …"), the home shows today's hours, and the booking 
 
 Orders and bookings have no backend: the site opens WhatsApp with the message ready to send to the phone in
 `restaurant.json`.
-
-Old links to `/pdfs/...` (printed QR codes, Google) redirect to `/menu-pdfs/` or, for menus no longer in use,
-to `/menu-pdfs-old/`.
 
 ## Dishes
 

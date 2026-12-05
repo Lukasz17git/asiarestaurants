@@ -159,7 +159,7 @@ let notFoundHtml = replaceHomeText(homeHtml, home.title, escapeHtml(texts.es.not
 notFoundHtml = replaceHomeText(notFoundHtml, `<link rel="canonical" href="${siteUrl}/"/>`, '<meta name="robots" content="noindex"/>')
 fs.writeFileSync(path.join(buildFolder, '404.html'), notFoundHtml)
 
-// The QR codes on the tables open /qr and /qr-new: the home's HTML, out of search results
+// The QR codes on the tables open /qr: the home's HTML, out of search results
 const qrHtml = replaceHomeText(homeHtml, `<link rel="canonical" href="${siteUrl}/"/>`, '<meta name="robots" content="noindex"/>')
 for (const route of qrRoutes) {
     fs.mkdirSync(path.join(buildFolder, route), { recursive: true })

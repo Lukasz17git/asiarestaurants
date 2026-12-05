@@ -1,6 +1,6 @@
 # Not used assets
 
-Dish photos, fonts and images the site doesn't use, kept to reuse them later. Nothing here is built or published:
+Dish photos, fonts, images and PDF menus the site doesn't use, kept to reuse them later. Nothing here is built or published:
 it's outside `public/` and no code imports it.
 
 | What | Where it goes to use it |
@@ -8,7 +8,8 @@ it's outside `public/` and no code imports it.
 | `photos-original/` and `photos-compressed/`: 54 dishes, each as a PNG and a WebP with the same name | `public/dishes/`, then follow [Dishes](../README.md#dishes) in the main README |
 | `Fonts/`: Afterglow, Calama (`Calama_new.ttf`), Open Sans Condensed Light (`.ttf` and `OpenSans.woff2`), and the `.ttf` of AsianHiro and Italianno (the site uses their `.woff2`) | `public/Fonts/` |
 | `og-image.webp`: the old picture shown when the site's link is shared | `public/` |
-| `qr-asiarestaurants.png`: the old site's QR code, 3000 px | `public/` |
+| `qr-asiarestaurants.png`: the printed QR code, 3000 px; opens `https://www.asiarestaurants.es/qr` | `public/` |
+| `menu-pdfs-old/`: 9 old PDF menus the site no longer links, and `CartaJulio2023.pdf`, which the removed `/qr-new` page opened | `public/menu-pdfs/` |
 | `menu-maker-extras/`: the empty plates (`empty.png` to `empty_4.png`), the «PRÓXIMAMENTE» plate the menu maker showed for a dish without a photo (`default_meal.png`), from asiarestaurants-menu-maker-next | `public/dishes/` |
 
 ## Dish photos
